@@ -4,7 +4,7 @@
 
 Attach the boundary of a city, and the tool finds the open data, writes letters for the rest, and draws the maps and the report from the decisions you take.
 
-**[Download for Windows](https://github.com/fahadali63/fpro-master-planning-download/releases/latest/download/Fpro-Master-Planning-Setup.exe)** · version 2.0.0 · 650 MB · Windows 10 or 11, 64 bit
+**[Download for Windows](https://github.com/fahadali63/fpro-master-planning-download/releases/latest/download/Fpro-Master-Planning-Setup.exe)** · version 2.0.1 · 630 MB · Windows 10 or 11, 64 bit
 
 ![The overview of an invented town](docs/overview.webp)
 
